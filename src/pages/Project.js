@@ -800,21 +800,21 @@ export default function Project() {
               <h2 id="1gc">1. General Conduct</h2>
 
               <h3 id="1gc-respectful">Treat other users respectfully.</h3>
-              __NAME__ is a place where everyone is welcome, regardless of their background. Treat everyone respectfully.
+              <p>__NAME__ is a place where everyone is welcome, regardless of their background. Treat everyone respectfully.</p>
               <ul>
                 <li>Do <strong>not</strong> use discriminatory or offensive language.</li>
                 <li>Do <strong>not</strong> attack a person because of their race, ethnicity, biological sex, gender identity, sexual orientation, religion, disability, or any other personal characteristic.</li>
               </ul>
 
               <h3 id="1gc-constructive">Phrase your criticism constructively.</h3>
-              Everyone on __NAME__ is learning. On a project, feel free to say something you like about it and offer suggestions, but do <strong>not</strong> be rude or condescending.
+              <p>Everyone on __NAME__ is learning. On a project, feel free to say something you like about it and offer suggestions, but do <strong>not</strong> be rude or condescending.</p>
               <ul>
                 <li>For example, instead of: "There are so many things wrong with your project: ..."</li>
                 <li>Try this: "Great work! [something you appreciate] I have a few suggestions though: ..."</li>
               </ul>
 
               <h3 id="1gc-appropriate">Keep all language appropriate for all ages.</h3>
-              Do <strong>not</strong> use profanity, vulgar language, or racial slurs. Censor swearing is also not allowed. This applies to all content on __NAME__, including but not limited to:
+              <p>Do <strong>not</strong> use profanity, vulgar language, or racial slurs. Censor swearing is also not allowed. This applies to all content on __NAME__, including but not limited to:</p>
               <ul>
                 <li>Usernames</li>
                 <li>Project titles</li>
@@ -824,7 +824,7 @@ export default function Project() {
               </ul>
 
               <h3 id="1gc-private">Keep personal information private.</h3>
-              Avoid sharing or requesting:
+              <p>Avoid sharing or requesting:</p>
               <ul>
                 <li>Real names</li>
                 <li>Phone numbers</li>
@@ -834,20 +834,21 @@ export default function Project() {
               </ul>
 
               <h3 id="1gc-divisive">Stay away from divisive and inflammatory topics.</h3>
-              Debating politics, religion, or other inflammatory topics only serves to divide the community, disrespecting its purpose which is to provide a welcoming environment for all programmers to flourish. As such:
+              <p>Debating politics, religion, or other inflammatory topics only serves to divide the community, disrespecting its purpose which is to provide a welcoming environment for all programmers to flourish. As such:</p>
               <ul>
                 <li>Do <strong>not</strong> post projects, discussions, or any other content that may create heated debates about inflammatory topics.</li>
                 <li>If you encounter an inflammatory post, do <strong>not</strong> engage with it; simply flag it and move on.</li>
               </ul>
-              Religious expression is allowed on __NAME__; just remember to be respectful about it.
+              <p>Religious expression is allowed on __NAME__; just remember to be respectful about it.</p>
 
               <h2 id="2dg">2. Discussion Guidelines</h2>
 
               <h3 id="2dg-respectful">Keep all discussions respectful.</h3>
+           
               All discussions must comply with the general conduct guidelines (see <a href="#1gc">1. General Conduct</a>).
 
               <h3 id="2dg-low-quality">Do not post low-quality discussions.</h3>
-              This includes:
+              <p>This includes:</p>
               <ul>
                 <li>Repeated posts (spamming)</li>
                 <li>Vote soliciting</li>
@@ -858,21 +859,21 @@ export default function Project() {
               </ul>
 
               <h3 id="2dg-advertising">Advertising</h3>
-              Advertising is only permitted where it is explicitly allowed.
+              <p>Advertising is only permitted where it is explicitly allowed.</p>
               <ul>
                 <li>Do <strong>not</strong> post unsolicited advertisements on projects, profiles, or in forums.</li>
                 <li>You may advertise on a project or profile if its creator explicitly permits it.</li>
                 <li>The Show and Tell forum is specifically intended for sharing and promoting your own projects and creations.</li>
               </ul>
-              When making a suggestion, you may link to an example project or tutorial if it is relevant to the discussion; this does not count as unsolicited advertising. Do not use these exceptions as an excuse to spam or repeatedly promote your content.
+              <p>When making a suggestion, you may link to an example project or tutorial if it is relevant to the discussion; this does not count as unsolicited advertising. Do not use these exceptions as an excuse to spam or repeatedly promote your content.</p>
 
               <h2 id="3pg">3. Project Guidelines</h2>
 
               <h3 id="3pg-respectful">Keep all projects respectful.</h3>
-              All projects must comply with the general conduct guidelines (see <a href="#1gc">1. General Conduct</a>).
+              <p>All projects must comply with the general conduct guidelines (see <a href="#1gc">1. General Conduct</a>).</p>
 
               <h3 id="3pg-plagiarism">Do not post plagiarized content.</h3>
-              Plagiarism is the act of misrepresenting someone else's work as your own. This includes:
+              <p>Plagiarism is the act of misrepresenting someone else's work as your own. This includes:</p>
               <ul>
                 <li>Copying code from another project without proper attribution</li>
                 <li>Copying code from a community-made tutorial in this site without proper attribution</li>
@@ -889,12 +890,12 @@ export default function Project() {
               </ul>
 
               <h2 id="4tg">4. Tutorial Guidelines</h2>
-              Left blank for now. It is undecided whether this site will have tutorials as a native feature.
+              <p>Left blank for now. It is undecided whether this site will have tutorials as a native feature.</p>
 
               <h2 id="5ai">5. AI Content</h2>
-              AI is meant to be a tool. It's not supposed to code for you. Its purpose is to help users learn, understand, troubleshoot, and improve their work, not replace the effort that goes into creating it. 
+              <p>AI is meant to be a tool. It's not supposed to code for you. Its purpose is to help users learn, understand, troubleshoot, and improve their work, not replace the effort that goes into creating it.
               
-              Things AI CAN do
+              Things AI <strong>CAN</strong> do</p>
               <ul>
                 <li>Explain code, functions, and programming concepts.</li>
                 <li>Help users understand and fix errors in their code.</li>
@@ -905,7 +906,7 @@ export default function Project() {
                 <li>Provide examples that users can learn from.</li>
                 <li>Help users optimize code and improve performance.</li>
               </ul>
-              Things AI SHOULDN'T do
+              Things AI <strong>SHOULDN'T</strong> do
               <ul>
                 <li>Generate entire projects for users to publish as their own work.</li>
                 <li>Replace the user's effort in learning and understanding code.</li>
